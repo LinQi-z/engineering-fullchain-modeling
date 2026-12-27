@@ -75,7 +75,7 @@ solidcraft-mcp/
       config:
         serverName: solidcraft
         transport: stdio
-        command: 'C:\Users\ADMIN_11929\Desktop\agent读取目录\柒的文件库\可用工具\solidcraft\solidcraft-cli.exe'
+        command: 'C:\tools\solidcraft\solidcraft-cli.exe'
         args: ['mcp']
         failOnStartupError: true
 ```
@@ -172,7 +172,7 @@ SolidCraft 是参数化 CAD，**建模过程本身就是 JSON 命令数组**（M
 
 ## 6.4 实测样本：电池支架 1.0（2026-12-10）
 
-> 已入库：`现役任务/工程软件联动/工程全链路/建模生产/样本/电池支架_C33-3x2_p40_v01.step`（42,640 B，sha256 `6698EF0A…`，说明见同目录 `样本/README.md`）。
+> 已入库：`现役任务/工程软件联动/工程全链路/建模生产/样本/电池支架_C33-3x2_p40_v01/电池支架_C33-3x2_p40_v01.step`（42,640 B，sha256 `6698EF0A…`，说明见同目录 `README.md`）。
 > 收入时原名 `电池支架1.0.step`，再前叫 `支架1.step`（同大小同 mtime 同几何，判定同一件改名）；2026-12-10 已按转换规范 §3 改为现名。
 
 林柒提供的真件，用来检验「能不能用」。解析结果（只读文本，未引入 CAD）：
